@@ -3,8 +3,9 @@
 Venduo's plugin for Claude reads your Meta Ads account (Facebook and Instagram
 ads) from your workspace's own brain and frameworks: how Claude starts a
 Venduo session, plus shortcuts for media-buying reviews, creative analysis,
-creative pipeline planning and adapting reference ads, and a command that sets
-up or refreshes that brain with you.
+creative pipeline planning, adapting reference ads and a first look at a new
+workspace's account, and a command that sets up or refreshes that brain with
+you.
 
 | Shortcut | What it does |
 |---|---|
@@ -12,6 +13,7 @@ up or refreshes that brain with you.
 | `/creative-analysis` | Read the creatives running on this Meta account, or in one ad set or campaign, using this workspace's Venduo brain and creative analysis framework. Read-only - it ends in a reading and recommendations, never in a change. |
 | `/pipeline-plan` | Read creative demand against supply for this Meta account, or one slice of it, over a horizon, using this workspace's Venduo brain and creative-pipeline framework. Read-only - it ends in a reading and recommendations, never in a change. |
 | `/adapt-reference-ad` | Deconstruct a reference ad in Venduo's creative vocabulary and adapt it for one of this workspace's ICPs, in its brand voice. Read-only - it ends in a brief and a script for the user's own production, and changes nothing on Meta. |
+| `/first-look` | A first look at this Meta account: the creatives of its first enrichment batch, read with this workspace's Venduo brain and creative analysis framework. Read-only - it ends in a reading and recommendations, never in a change. |
 
 Every shortcut is read-only: it changes nothing in your ad account.
 
