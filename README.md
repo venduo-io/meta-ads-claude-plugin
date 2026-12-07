@@ -13,9 +13,10 @@ you.
 | `/creative-analysis` | Read the creatives running on this Meta account, or in one ad set or campaign, using this workspace's Venduo brain and creative analysis framework. Read-only - it ends in a reading and recommendations, never in a change. |
 | `/pipeline-plan` | Read creative demand against supply for this Meta account, or one slice of it, over a horizon, using this workspace's Venduo brain and creative-pipeline framework. Read-only - it ends in a reading and recommendations, never in a change. |
 | `/adapt-reference-ad` | Deconstruct a reference ad in Venduo's creative vocabulary and adapt it for one of this workspace's ICPs, in its brand voice. Read-only - it ends in a brief and a script for the user's own production, and changes nothing on Meta. |
-| `/first-look` | A first look at this Meta account: the creatives of its first enrichment batch, read with this workspace's Venduo brain and creative analysis framework. Read-only - it ends in a reading and recommendations, never in a change. |
+| `/first-look` | A first look at this Meta account: the creatives of its first enrichment batch, read with this workspace's Venduo brain and creative analysis framework, then an enrichment scope saved in Venduo only on your yes. Nothing changes on Meta. |
 
-Every shortcut is read-only: it changes nothing in your ad account.
+Every shortcut changes nothing in your ad account. `/first-look` ends by
+offering an enrichment scope, which it saves in Venduo only on your yes.
 
 | Command | What it does |
 |---|---|
