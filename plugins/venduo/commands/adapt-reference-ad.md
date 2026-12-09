@@ -6,7 +6,10 @@ Adapt the reference ad the user named with this command for this business, for t
 1. Call get_workspace_brain, once per chat. It carries the ICPs, and the company and brand context.
    Everything below is written for THIS business, not for advertising in general,
    and the brain is where this business is written down.
-   Where the brain's messaging (the "## Messaging (as of …)" line in its text)
+   Once the ICP is known (step 6 at the latest, always before step 7 writes), read the
+   messaging document: `get_workspace_brain` with `sections: ["messaging"]` and the
+   ICP's name as `icp`, or without `icp` for an audience the brain does not list.
+   Where that read's messaging (the "## Messaging (as of …)" line in its text)
    is set, take the positioning, this ICP's row, the objections and the claims from it:
    a claim that is not in its `clearedClaims` is `[NEEDED]`, whatever the brand prose says.
 2. Read venduo://creative/vocabulary with Venduo's read_resource tool — the words and the exact values Venduo classifies a creative into; use them verbatim from here on. Read it even if you believe you know the method: this workspace may have edited it. If the brain's enabledFrameworks (the "Venduo frameworks enabled on MCP" line in its text) does not show it on MCP, say that this workspace has not switched that framework on, and read from Venduo's facts alone.
@@ -29,6 +32,7 @@ Adapt the reference ad the user named with this command for this business, for t
    the evidence for each call in a few words — what in the ad made you pick it.
    Where the reference does not show one, write `[NEEDED]` rather than a guess.
 6. ADAPT it for the ICP the user named, resolved to one of the ICPs the brain declares, and say which; if they named none, for ONE ICP from the brain — name which, and why it is the one this reference suits. Use the brain's own words for that audience.
+   If you have not yet made step 1's messaging read for that ICP, make it now.
    Keep what makes the reference work — its `messageFramework` and the shape of
    its hook — and replace everything specific to its advertiser: the claims, the
    proof, the product moment, the audience cue. First check with

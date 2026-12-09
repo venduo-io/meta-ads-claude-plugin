@@ -3,7 +3,7 @@ description: A first look at this Meta account: the creatives of its first enric
 ---
 Give a first look at this ad account, read from its first enrichment batch, then offer an enrichment scope, saved in Venduo only on the user's yes. Nothing changes on Meta. If the user asked something with this command, answer it within that reading.
 
-1. Call get_workspace_brain, once per chat. The user's ICPs, with the messaging written for each, and any text in the framework marked *Workspace edit*, come before Venduo's default reasoning.
+1. Call get_workspace_brain, once per chat. The user's ICPs, which of them have messaging written, and any text in the framework marked *Workspace edit*, come before Venduo's default reasoning.
 2. Read venduo://frameworks/creative-analysis with Venduo's read_resource tool. Read it even if you believe you know the method: this workspace may have edited it. If the brain's enabledFrameworks (the "Venduo frameworks enabled on MCP" line in its text) does not show it on MCP, say that this workspace has not switched that framework on, and read from Venduo's facts alone.
 3. Before any call to Meta's Ads MCP, take the ad account from the brain's adAccount.adAccountId (the "Meta ad account" line in its text) and pass it as ad_account_id. Never pick an account from Meta's own list; if the brain has neither, ask the user which account.
 4. Read venduo://workspace/onboarding/first-batch with Venduo's read_resource tool. Its State section names the batch's state first. Say the words given for that state as written, filling each bracket from the resource alone:
