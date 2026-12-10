@@ -9,21 +9,22 @@ you.
 
 | Shortcut | What it does |
 |---|---|
-| `/media-buying-review` | Analyse one Meta campaign, ad set or ad, or review the whole account, using this workspace's Venduo brain and media-buying framework. Read-only - it ends in a reading and recommendations, never in a change. |
-| `/creative-analysis` | Read the creatives running on this Meta account, or in one ad set or campaign, using this workspace's Venduo brain and creative analysis framework. Read-only - it ends in a reading and recommendations, never in a change. |
-| `/pipeline-plan` | Read creative demand against supply for this Meta account, or one slice of it, over a horizon, using this workspace's Venduo brain and creative-pipeline framework. Read-only - it ends in a reading and recommendations, never in a change. |
-| `/adapt-reference-ad` | Deconstruct a reference ad in Venduo's creative vocabulary and adapt it for one of this workspace's ICPs, in its brand voice. Read-only - it ends in a brief and a script for the user's own production, and changes nothing on Meta. |
-| `/first-look` | A first look at this Meta account: the creatives of its first enrichment batch, read with this workspace's Venduo brain and creative analysis framework, then an enrichment scope saved in Venduo only on your yes. Nothing changes on Meta. |
+| `/media-buying-review` | Analyse one Meta campaign, ad set or ad, or review the whole account. It uses this workspace's Venduo brain and media-buying framework. Read-only - it ends in a reading and recommendations, never in a change. |
+| `/creative-analysis` | Read the creatives running on this Meta account, or in one ad set or campaign. It uses this workspace's Venduo brain and creative analysis framework. Read-only - it ends in a reading and recommendations, never in a change. |
+| `/pipeline-plan` | Read creative demand against supply for this Meta account, or one slice of it, over a horizon. It uses this workspace's Venduo brain and creative-pipeline framework. Read-only - it ends in a reading and recommendations, never in a change. |
+| `/adapt-reference-ad` | Deconstruct a reference ad and adapt it for one of this workspace's ICPs, in its brand voice. It uses Venduo's creative vocabulary. Read-only - it ends in a brief and a script for the user's own production, and changes nothing on Meta. |
+| `/first-look` | Give a first look at this Meta account from its first enrichment batch. It uses this workspace's Venduo brain and creative analysis framework, then offers an enrichment scope saved in Venduo only on your yes. Nothing changes on Meta. |
 
-Every shortcut changes nothing in your ad account. `/first-look` ends by
-offering an enrichment scope, which it saves in Venduo only on your yes.
+Every shortcut changes nothing in your ad account. The Venduo `/first-look`
+command ends by offering an enrichment scope, which it saves in Venduo only on
+your yes.
 
 | Command | What it does |
 |---|---|
 | `/setup` | Set up or refresh this workspace's Venduo brain with the user, one area or all of it. It writes to the Venduo brain only what the user accepts, and never to Meta. |
 
-`/setup` writes to your Venduo brain, and only what you
-accept; it changes nothing on Meta.
+The Venduo `/setup` command writes to your Venduo brain,
+and only what you accept; it changes nothing on Meta.
 
 You need a Venduo workspace: <https://venduo.io>.
 
@@ -45,6 +46,9 @@ You need a Venduo workspace: <https://venduo.io>.
 ```
 
 Then connect the Venduo server under `/mcp`.
+
+In Claude Code, a command carries the plugin's name:
+`/venduo:setup`, `/venduo:first-look` and so on.
 
 If you already use the standalone Venduo skill, remove it when you install the
 plugin: the plugin holds the same skill.

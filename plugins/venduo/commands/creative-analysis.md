@@ -1,9 +1,9 @@
 ---
-description: Read the creatives running on this Meta account, or in one ad set or campaign, using this workspace's Venduo brain and creative analysis framework. Read-only - it ends in a reading and recommendations, never in a change.
+description: Read the creatives running on this Meta account, or in one ad set or campaign. It uses this workspace's Venduo brain and creative analysis framework. Read-only - it ends in a reading and recommendations, never in a change.
 ---
 Read the creatives running in what the user named with this command: the whole account, an ad set or a campaign; if they named nothing, read the whole account and say so.
 
-1. Call get_workspace_brain, once per chat. The user's ICPs, and any text in the framework marked *Workspace edit*, come before Venduo's default reasoning.
+1. Call get_workspace_brain with pluginVersion: "1.0.14", once per chat. The user's ICPs, and any text in the framework marked *Workspace edit*, come before Venduo's default reasoning.
 2. Read venduo://frameworks/creative-analysis with Venduo's read_resource tool. Read it even if you believe you know the method: this workspace may have edited it. If the brain's enabledFrameworks (the "Venduo frameworks enabled on MCP" line in its text) does not show it on MCP, say that this workspace has not switched that framework on, and read from Venduo's facts alone.
 3. Before any call to Meta's Ads MCP, take the ad account from the brain's adAccount.adAccountId (the "Meta ad account" line in its text) and pass it as ad_account_id. Never pick an account from Meta's own list; if the brain has neither, ask the user which account.
 4. State the share of spend the reading stands on before any finding.

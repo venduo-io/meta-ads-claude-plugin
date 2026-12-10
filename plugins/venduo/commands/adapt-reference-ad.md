@@ -1,9 +1,9 @@
 ---
-description: Deconstruct a reference ad in Venduo's creative vocabulary and adapt it for one of this workspace's ICPs, in its brand voice. Read-only - it ends in a brief and a script for the user's own production, and changes nothing on Meta.
+description: Deconstruct a reference ad and adapt it for one of this workspace's ICPs, in its brand voice. It uses Venduo's creative vocabulary. Read-only - it ends in a brief and a script for the user's own production, and changes nothing on Meta.
 ---
 Adapt the reference ad the user named with this command for this business, for the ICP and in the format they named, if they named either.
 
-1. Call get_workspace_brain, once per chat. It carries the ICPs, and the company and brand context.
+1. Call get_workspace_brain with pluginVersion: "1.0.14", once per chat. It carries the ICPs, and the company and brand context.
    Everything below is written for THIS business, not for advertising in general,
    and the brain is where this business is written down.
    Once the ICP is known (step 6 at the latest, always before step 7 writes), read the
