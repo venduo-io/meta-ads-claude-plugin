@@ -3,7 +3,7 @@ description: Deconstruct a reference ad and adapt it for one of this workspace's
 ---
 Adapt the reference ad the user named with this command for this business, for the ICP and in the format they named, if they named either.
 
-1. Call get_workspace_brain with pluginVersion: "1.0.14", once per chat. It carries the ICPs, and the company and brand context.
+1. Call get_workspace_brain with pluginVersion: "1.0.15", once per chat. It carries the ICPs, and the company and brand context.
    Everything below is written for THIS business, not for advertising in general,
    and the brain is where this business is written down.
    Once the ICP is known (step 6 at the latest, always before step 7 writes), read the
@@ -53,7 +53,7 @@ Adapt the reference ad the user named with this command for this business, for t
 10. Venduo produces nothing. The brief and the script are for the customer's own
    production: Venduo does not write, shoot, generate or upload creative, and
    changes nothing on Meta.
-11. End in a brief and a script for the user's own production, and change nothing: give any Meta-side change as the breadcrumb block from venduo://reference/execute-by-reference, for the user to carry out.
+11. End in a brief and a script for the user's own production, and change nothing: give any Meta-side change as the breadcrumb block from venduo://reference/execute-by-reference, for the user to carry out. Before you hand over a page, a document, a deck or a board, read venduo://reference/output-standard with Venduo's read_resource tool and follow it.
 
     change:        one line — the entity, and the change, from → to
     entities:      [{ kind: campaign | adset | ad | creative | asset, id }]
