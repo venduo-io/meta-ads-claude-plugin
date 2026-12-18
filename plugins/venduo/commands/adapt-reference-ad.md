@@ -3,7 +3,7 @@ description: Deconstruct a reference ad and adapt it for one of this workspace's
 ---
 Adapt the reference ad the user named with this command for this business, for the ICP and in the format they named, if they named either.
 
-1. Call get_workspace_brain with pluginVersion: "1.0.16", once per chat. It carries the ICPs, and the company and brand context.
+1. Call get_workspace_brain with pluginVersion: "1.0.17", once per chat. It carries the ICPs, and the company and brand context.
    Everything below is written for THIS business, not for advertising in general,
    and the brain is where this business is written down.
    Once the ICP is known (step 6 at the latest, always before step 7 writes), read the
@@ -24,7 +24,7 @@ Adapt the reference ad the user named with this command for this business, for t
      any other, and in step 6 every part that is that brand's own is replaced;
    - a description, a script or a link the user pasted → NO tool call. Work from
      their words, and say that the deconstruction rests on the text you were given
-     rather than on anything Venduo has seen;
+     rather than on anything Venduo has enriched;
    - nothing named yet → ask which ad to adapt, and stop there; a reference you cannot resolve → say so and ask.
 5. DECONSTRUCT it in the vocabulary: its `concept`, `hookCategory`,
    `messageFramework`, `tone`, how it was made (the facts §7 names, then
