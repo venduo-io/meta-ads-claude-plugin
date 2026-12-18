@@ -39,8 +39,9 @@ Adapt the reference ad the user named with this command for this business, for t
    `find_creatives_by_brief` whether this account's library already holds something close;
    if it does, adapt away from it rather than producing a near-duplicate.
 7. WRITE the output in two parts:
-   a. THE BRIEF, in the `creativeBrief` fields the vocabulary lists (§8), with
-      `framework` and `tone` taking values from the vocabulary's own lists;
+   a. THE BRIEF, in the parts and order venduo://reference/brief-format gives (read it with
+      Venduo's read_resource tool), its Keep / change part naming the framework and tone in
+      the vocabulary's own values;
    b. THE SCRIPT in the format the user named, or if they named none, in the reference's own format, section by section in the structure §7 gives for that format.
       Give each section what is said (`script`), what is written on screen
       (`onScreenText`) and what is shown (`visual`).
