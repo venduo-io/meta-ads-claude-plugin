@@ -3,7 +3,7 @@ description: Deconstruct a reference ad and adapt it for one of this workspace's
 ---
 Adapt the reference ad the user named with this command for this business, for the ICP and in the format they named, if they named either.
 
-1. Call get_workspace_brain with pluginVersion: "1.0.15", once per chat. It carries the ICPs, and the company and brand context.
+1. Call get_workspace_brain with pluginVersion: "1.0.16", once per chat. It carries the ICPs, and the company and brand context.
    Everything below is written for THIS business, not for advertising in general,
    and the brain is where this business is written down.
    Once the ICP is known (step 6 at the latest, always before step 7 writes), read the
