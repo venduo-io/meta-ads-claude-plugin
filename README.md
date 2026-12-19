@@ -4,8 +4,8 @@ Venduo's plugin for Claude reads your Meta Ads account (Facebook and Instagram
 ads) from your workspace's own brain and frameworks: how Claude starts a
 Venduo session, plus shortcuts for media-buying reviews, creative analysis,
 creative pipeline planning, adapting reference ads and a first look at a new
-workspace's account, and a command that sets up or refreshes that brain with
-you.
+workspace's account, a command that sets up or refreshes that brain with you,
+and one that builds a report on your account.
 
 | Shortcut | What it does |
 |---|---|
@@ -22,9 +22,12 @@ your yes.
 | Command | What it does |
 |---|---|
 | `/setup` | Set up or refresh this workspace's Venduo brain with the user, one area or all of it. It writes to the Venduo brain only what the user accepts, and never to Meta. |
+| `/report` | Build Venduo's report on this ad account, and on one campaign's ads where they are enriched. It writes to Venduo only an enrichment scope the user accepts, and never to Meta; it schedules nothing. |
 
 The Venduo `/setup` command writes to your Venduo brain,
-and only what you accept; it changes nothing on Meta.
+and only what you accept; it changes nothing on Meta. The Venduo
+`/report` command saves in Venduo only an enrichment scope,
+on your yes; it schedules nothing and changes nothing on Meta.
 
 You need a Venduo workspace: <https://venduo.io>.
 
